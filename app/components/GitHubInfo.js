@@ -32,7 +32,7 @@ export default function GitHubInfo() {
         You can view the source code for this NextJS homework assignment on
         GitHub:{" "}
         <a
-          href="https://github.com/OlinLe/CSCI331-Web-Design"
+          href="https://github.com/OlinLe/CSCI331-NextJs"
           style={{ color: "blue", textDecoration: "underline" }}
           target="_blank"
           rel="noopener noreferrer"
